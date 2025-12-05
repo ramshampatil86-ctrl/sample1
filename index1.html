@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixed Code Website</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f0f0f0;
+    }
+
+    header {
+        background: #333;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .btn {
+        background: #3498db;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+
+    .btn:hover {
+        background: #2980b9;
+    }
+
+    .box {
+        width: 300px;
+        padding: 20px;
+        margin: 40px auto;
+        background: white;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    #message {
+        margin-top: 15px;
+        font-size: 18px;
+        color: #333;
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Mixed HTML + CSS + JavaScript</h1>
+</header>
+
+<div class="box">
+    <h2>Click the button</h2>
+    <button class="btn" onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+</div>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").innerText = "Hello! JavaScript is working 🎉";
+    }
+</script>
+
+</body>
+</html>
